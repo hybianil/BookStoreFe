@@ -1,0 +1,5 @@
+query paramaters 
+
+ A query in a API refers to sending a request to an API to retrieve,filter or search manipulate data,often using parameters using specify what is needed.these query can performed by via url
+
+ oru API-yile oru anyeshanam ennathu daatta veendedukkano filttar cheyyaano thirayaano oru API-yilekku oru abhyarthana aykkunnathineyaanu soochippikkunnathu, palappozhum aavashyamullathu vyakthamaakkunna paaraameeterukal upayogikkunnu. ee anyeshanam URL vazhi nadappilaakkan kazhiyum.

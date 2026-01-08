@@ -1,0 +1,1 @@
+export const BaseUrl = 'https://bookstorebe-hw8j.onrender.com'
